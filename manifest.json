@@ -1,1 +1,13 @@
-{"manifest_version": 3,"name": "The Daily Daryl","version": "1.0","description": "A simple custom Chrome extension.","action": {"default_popup": "popup.html"}}
+
+{
+  "manifest_version": 3,
+  "name": "The Daily Daryl",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://githubusercontent.com*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
